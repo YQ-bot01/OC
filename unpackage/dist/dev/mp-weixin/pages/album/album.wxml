@@ -1,0 +1,1 @@
+<view class="page"><image class="screen-img" src="{{a}}"/><scroll-view class="wrap" scroll-y><view class="icon-box"><view wx:for="{{b}}" wx:for-item="img" wx:key="b" class="img-box" bindtap="{{img.c}}"><image class="icon" src="{{img.a}}" mode="aspectFit"/></view></view></scroll-view></view>

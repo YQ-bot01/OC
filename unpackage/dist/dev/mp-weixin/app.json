@@ -1,0 +1,20 @@
+{
+  "pages": [
+    "pages/splash/SplashVideo",
+    "pages/index/index",
+    "pages/about/about",
+    "pages/about/personInfo",
+    "pages/about/wordInfo",
+    "pages/about/weaponInfo",
+    "pages/tracks/tracks",
+    "pages/album/album",
+    "pages/explore/explore"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "usingComponents": {}
+}

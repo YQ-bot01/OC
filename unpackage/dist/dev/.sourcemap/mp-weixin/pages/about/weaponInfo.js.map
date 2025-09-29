@@ -1,0 +1,1 @@
+{"version":3,"file":"weaponInfo.js","sources":["D:/DownLoad/HBuilderX.4.76.2025082103/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvYWJvdXQvd2VhcG9uSW5mby52dWU"],"sourcesContent":["import MiniProgramPage from 'E:/project/OCTest20250731/uniapptest20250926/pages/about/weaponInfo.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;;;;;AACA,GAAG,WAAW,eAAe;"}

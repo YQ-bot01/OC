@@ -1,0 +1,20 @@
+"use strict";
+const _imports_0$3 = "/static/start1.mp4";
+const _imports_0$2 = "/static/OCindex.jpg";
+const _imports_0$1 = "/static/bg01.png";
+const _imports_1$2 = "/static/aboutPersn.png";
+const _imports_2 = "/static/aboutWord.png";
+const _imports_3 = "/static/aboutWeapon.png";
+const _imports_1$1 = "/static/YanQiHeadShot.png";
+const _imports_0 = "/static/bg02.png";
+const _imports_1 = "/static/weaponHeadShot.png";
+exports._imports_0 = _imports_0$3;
+exports._imports_0$1 = _imports_0$2;
+exports._imports_0$2 = _imports_0$1;
+exports._imports_0$3 = _imports_0;
+exports._imports_1 = _imports_1$2;
+exports._imports_1$1 = _imports_1$1;
+exports._imports_1$2 = _imports_1;
+exports._imports_2 = _imports_2;
+exports._imports_3 = _imports_3;
+//# sourceMappingURL=../../.sourcemap/mp-weixin/common/assets.js.map

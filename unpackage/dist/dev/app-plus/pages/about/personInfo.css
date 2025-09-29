@@ -1,0 +1,53 @@
+
+.page[data-v-996abc24] {
+		height: 100%;
+}
+.screen-img[data-v-996abc24] {
+		position: fixed;
+		left: 0;
+		top: 0;
+		width: 100vw;
+		height: 100vh;
+		opacity: .25;
+		z-index: 1;
+		pointer-events: none;
+}
+.wrap[data-v-996abc24] {
+		position: relative;
+		z-index: 2;
+		height: 100vh;
+		padding: 1.25rem 1.875rem;
+		box-sizing: border-box;
+		overflow-y: auto;
+}
+.headShot[data-v-996abc24] {
+		width: 15.625rem;
+		height: 15.625rem;
+		display: block;
+		margin: 0 auto 1.5625rem;
+}
+.row[data-v-996abc24] {
+		margin-bottom: 0.75rem;
+}
+
+	/* 统一加大间距 */
+.label[data-v-996abc24] {
+		font-size: 1rem;
+		color: #084579;
+		font-weight: 600;
+}
+.value[data-v-996abc24] {
+		font-size: 0.9375rem;
+		color: #000;
+		line-height: 1.6;
+}
+.para[data-v-996abc24] {
+		display: block;
+		font-size: 0.9375rem;
+		color: #000;
+		line-height: 1.6;
+		margin-bottom: 0.5625rem;
+		/* 段间距 */
+		text-indent: 2em;
+		/* 每段前空两格 */
+}

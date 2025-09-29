@@ -1,0 +1,66 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			
+			// "path":"pages/splash/SplashVideo",
+			"path": "pages/index/index",
+			// "path": "pages/album/album",
+			"style": {
+				"navigationBarTitleText": "Yan"
+			}
+		},
+		{
+			"path": "pages/about/about",
+			"style": {
+				"navigationBarTitleText": "关于"
+			}
+		},
+		{
+			"path": "pages/about/personInfo",
+			"style": {
+				"navigationBarTitleText": "个人信息"
+			}
+		},
+		{
+			"path": "pages/about/wordInfo",
+			"style": {
+				"navigationBarTitleText": "四方世界"
+			}
+		},
+		{
+			"path": "pages/about/weaponInfo",
+			"style": {
+				"navigationBarTitleText": "武器装备"
+			}
+		},
+		{
+			"path": "pages/tracks/tracks",
+			"style": {
+				"navigationBarTitleText": "行迹"
+			}
+		},
+		{
+			"path": "pages/album/album",
+			"style": {
+				"navigationBarTitleText": "相册"
+			}
+		},
+		{
+			"path": "pages/explore/explore",
+			"style": {
+				"navigationBarTitleText": "探索"
+			}
+		}
+		// {
+		//   "path": "pages/message/message",
+		//   "style": { "navigationBarTitleText": "传信" }
+		// }
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"wordInfo.js","sources":["D:/DownLoad/HBuilderX.4.76.2025082103/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvYWJvdXQvd29yZEluZm8udnVl"],"sourcesContent":["import MiniProgramPage from 'E:/project/OCTest20250731/uniapptest20250926/pages/about/wordInfo.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}

@@ -1,0 +1,70 @@
+
+page.data-v-ed97299a,
+	.page.data-v-ed97299a {
+		height: 100%;
+}
+.bg.data-v-ed97299a {
+		position: fixed;
+		left: 0;
+		top: 0;
+		width: 100vw;
+		height: 100vh;
+		opacity: .25;
+		z-index: 1;
+		pointer-events: none;
+}
+.box.data-v-ed97299a {
+		position: relative;
+		z-index: 2;
+		height: 100vh;
+		padding: 40rpx;
+		box-sizing: border-box;
+}
+.timeline.data-v-ed97299a {
+		padding-left: 40rpx;
+		margin-top: 5vh;
+		position: relative;
+}
+.timeline.data-v-ed97299a::before {
+		/* 竖线 */
+		content: '';
+		position: absolute;
+		left: 20rpx;
+		top: 0;
+		bottom: 0;
+		width: 2rpx;
+		background: #084579;
+}
+.item.data-v-ed97299a {
+		display: flex;
+		margin-bottom: 50rpx;
+}
+.dot.data-v-ed97299a {
+		/* 圆点 */
+		width: 16rpx;
+		height: 16rpx;
+		border-radius: 50%;
+		background: #084579;
+		margin-right: 30rpx;
+		margin-top: 8rpx;
+		flex-shrink: 0;
+}
+.content.data-v-ed97299a {
+		flex: 1;
+}
+.year.data-v-ed97299a {
+		font-size: 26rpx;
+		color: #084579;
+		font-weight: 600;
+}
+.title.data-v-ed97299a {
+		font-size: 32rpx;
+		color: #222;
+		margin: 6rpx 0;
+		font-weight: 600
+}
+.desc.data-v-ed97299a {
+		font-size: 28rpx;
+		color: #555;
+		line-height: 1.6;
+}
