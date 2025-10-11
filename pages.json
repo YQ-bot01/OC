@@ -1,12 +1,11 @@
 {
 	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
 		{
-			
-			// "path":"pages/splash/SplashVideo",
+
 			"path": "pages/index/index",
-			// "path": "pages/album/album",
+			// "path": "pages/create/create",
 			"style": {
-				"navigationBarTitleText": "Yan"
+				"navigationBarTitleText": "燕语期年"
 			}
 		},
 		{
@@ -18,19 +17,25 @@
 		{
 			"path": "pages/about/personInfo",
 			"style": {
-				"navigationBarTitleText": "个人信息"
+				"navigationBarTitleText": "身份信息"
 			}
 		},
 		{
-			"path": "pages/about/wordInfo",
+			"path": "pages/about/memory",
 			"style": {
-				"navigationBarTitleText": "四方世界"
+				"navigationBarTitleText": "记忆碎片"
 			}
 		},
 		{
-			"path": "pages/about/weaponInfo",
+			"path": "pages/about/belongings",
 			"style": {
-				"navigationBarTitleText": "武器装备"
+				"navigationBarTitleText": "随身物品"
+			}
+		},
+		{
+			"path": "pages/about/photo",
+			"style": {
+				"navigationBarTitleText": "个人形象"
 			}
 		},
 		{
@@ -40,15 +45,21 @@
 			}
 		},
 		{
-			"path": "pages/album/album",
+			"path": "pages/study/study",
 			"style": {
-				"navigationBarTitleText": "相册"
+				"navigationBarTitleText": "学习"
 			}
 		},
+		 {
+		      "path": "pages/create/PoemDetail",
+		      "style": {
+		        "navigationBarTitleText": "诗的具体内容"
+		      }
+		    },
 		{
-			"path": "pages/explore/explore",
+			"path": "pages/create/create",
 			"style": {
-				"navigationBarTitleText": "探索"
+				"navigationBarTitleText": "创作"
 			}
 		}
 		// {
@@ -56,6 +67,13 @@
 		//   "style": { "navigationBarTitleText": "传信" }
 		// }
 	],
+	 "window": {
+	    "navigationBarBackgroundColor": "#ffffff",
+	    "navigationBarTextStyle": "black",
+	    "navigationBarTitleText": "诗词展示",
+	    "backgroundColor": "#eeeeee",
+	    "backgroundTextStyle": "light"
+	  },
 	"globalStyle": {
 		"navigationBarTextStyle": "black",
 		"navigationBarTitleText": "uni-app",

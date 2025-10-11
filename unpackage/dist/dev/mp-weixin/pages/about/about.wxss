@@ -19,20 +19,6 @@
 		top: 10vh;
 		left: 10vw;
 }
-.aboutWord {
-		position: absolute;
-		width: 300rpx;
-		height: 300rpx;
-		top: 35vh;
-		right: 10vw;
-}
-.aboutWeapon {
-		position: absolute;
-		width: 300rpx;
-		height: 400rpx;
-		top: 65vh;
-		left: 10vw;
-}
 .aboutPersnTxt {
 		position: absolute;
 		top: 17vh;
@@ -49,34 +35,71 @@
 		height: 1rpx;
 		background: #9E9E9E;
 }
-.aboutWordTxt {
+.memory {
 		position: absolute;
-		top: 44vh;
+		width: 300rpx;
+		height: 300rpx;
+		top: 30vh;
+		right: 10vw;
+}
+.memoryTxt {
+		position: absolute;
+		top: 38vh;
 		left: 10vw;
 		font-size: 39rpx;
 		color: #fff;
 		background-color: #333;
 }
-.aboutWordLine {
+.memoryLine {
 		position: absolute;
-		top: 48vh;
+		top: 42vh;
 		left: 10vw;
 		width: 35vw;
 		height: 1rpx;
 		background: #9E9E9E;
 }
-.aboutWeaponTxt {
+.belongings {
 		position: absolute;
-		top: 75vh;
+		width: 300rpx;
+		height: 400rpx;
+		top: 50vh;
+		left: 10vw;
+}
+.belongingsTxt {
+		position: absolute;
+		top: 61vh;
 		right: 10vw;
 		font-size: 39rpx;
 		color: #fff;
 		background-color: #333;
 }
-.aboutWeaponLine {
+.belongingsLine {
 		position: absolute;
-		top: 79vh;
+		top: 65vh;
 		right: 10vw;
+		width: 35vw;
+		height: 1rpx;
+		background: #9E9E9E;
+}
+.photo {
+		position: absolute;
+		width: 300rpx;
+		height: 320rpx;
+		top: 74vh;
+		right: 10vw;
+}
+.photoTxt {
+		position: absolute;
+		top: 82vh;
+		left: 10vw;
+		font-size: 39rpx;
+		color: #fff;
+		background-color: #333;
+}
+.photoLine {
+		position: absolute;
+		top: 86vh;
+		left: 10vw;
 		width: 35vw;
 		height: 1rpx;
 		background: #9E9E9E;

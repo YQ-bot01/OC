@@ -2,15 +2,16 @@
 Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
 const common_vendor = require("./common/vendor.js");
 if (!Math) {
-  "./pages/splash/SplashVideo.js";
   "./pages/index/index.js";
   "./pages/about/about.js";
   "./pages/about/personInfo.js";
-  "./pages/about/wordInfo.js";
-  "./pages/about/weaponInfo.js";
+  "./pages/about/memory.js";
+  "./pages/about/belongings.js";
+  "./pages/about/photo.js";
   "./pages/tracks/tracks.js";
-  "./pages/album/album.js";
-  "./pages/explore/explore.js";
+  "./pages/study/study.js";
+  "./pages/create/PoemDetail.js";
+  "./pages/create/create.js";
 }
 const _sfc_main = {
   onLaunch: function() {

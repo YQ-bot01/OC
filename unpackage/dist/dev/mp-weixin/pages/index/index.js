@@ -13,11 +13,11 @@ const _sfc_main = {
 };
 function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
   return {
-    a: common_assets._imports_0$1,
+    a: common_assets._imports_0,
     b: common_vendor.o(($event) => $options.go("/pages/about/about")),
     c: common_vendor.o(($event) => $options.go("/pages/tracks/tracks")),
-    d: common_vendor.o(($event) => $options.go("/pages/album/album")),
-    e: common_vendor.o(($event) => $options.go("/pages/explore/explore")),
+    d: common_vendor.o(($event) => $options.go("/pages/study/study")),
+    e: common_vendor.o(($event) => $options.go("/pages/create/create")),
     f: common_vendor.o(($event) => $options.go("/pages/message/message"))
   };
 }

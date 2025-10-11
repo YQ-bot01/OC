@@ -2,12 +2,12 @@
 <template>
 	<view class="page">
 		<!-- 第一张图：普通全屏图 -->
-		<image class="screen-img" src="/static/OCindex.jpg" />
+		<image class="screen-img" src="/static/background/OCindex.jpg" />
 		<view class="btn-box">
 			<view class="btn" @tap="go('/pages/about/about')">关于</view>
 			<view class="btn" @tap="go('/pages/tracks/tracks')">行迹</view>
-			<view class="btn" @tap="go('/pages/album/album')">相册</view>
-			<view class="btn" @tap="go('/pages/explore/explore')">探索</view>
+			<view class="btn" @tap="go('/pages/study/study')">学习</view>
+			<view class="btn" @tap="go('/pages/create/create')">创作</view>
 			<view class="btn" @tap="go('/pages/message/message')">传信</view>
 		</view>
 	</view>

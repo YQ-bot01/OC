@@ -1,0 +1,1 @@
+<view class="page"><image class="screen-img" src="{{a}}"/><scroll-view class="wrap" scroll-y><view class="poem-detail"><view class="poem-title">{{b}}</view><view class="poem-content">{{c}}</view></view></scroll-view></view>

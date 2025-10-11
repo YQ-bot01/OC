@@ -1,77 +1,87 @@
 <template>
 	<view class="page">
-		<image class="bg" src="/static/bg01.png" mode="aspectFill" />
-		<scroll-view class="box" scroll-y>
-			<view class="timeline">
-				<view class="item" v-for="(t,i) in list" :key="i">
-					<view class="dot" />
-					<view class="content">
-						<view class="year">{{ t.year }}</view>
-						<view class="title">{{ t.title }}</view>
-						<view class="desc">{{ t.desc }}</view>
-					</view>
+		<image class="screen-img" src="/static/background/bg01.png" />
+		<scroll-view class="wrap" scroll-y>
+			<view class="list">
+				<view v-for="(src,i) in pics" :key="i" class="cell" @tap="show(i)">
+					<image class="thumb" :src="src" mode="aspectFill" />
 				</view>
 			</view>
-			<!-- 底隙 -->
-			<view style="height: 40rpx" />
 		</scroll-view>
 	</view>
 </template>
 
 <script>
 	export default {
-		data: () => ({
-			list: [{
-					year: '2025.08.01',
-					title: '皮蛋',
-					desc: '在基地外捡到严重营养不良的幼年流浪猫。依照其性格和毛色，取名皮蛋。'
-				},
-				{
-					year: '2020.06.01',
-					title: '女娲基地',
-					desc: '作为初级研究员，进入女娲1号应急救援基地。执行救援任务信息保障任务。'
-				},
-				{
-					year: '不详',
-					title: '百年之约',
-					desc: '误入幻境，有一个人说咱们百年之后会再见。是谁？为什么是百年？'
-				},
-				{
-					year: '2016.09.01',
-					title: '鲲鹏教育基地',
-					desc: '通过能力测试，进入鲲鹏教育基地前沿科技研究院。'
-				},
-				{
-					year: '2002.07.21',
-					title: '沉痛的梦境',
-					desc: '身陷囹圄，被挚友所救，而挚友因此惨死。'
-				},
-				{
-					year: '不详',
-					title: '坠亡：被安排的目击',
-					desc: '目睹一位少女捧着花束，丛高楼坠亡。似乎被刻意卡准时间，究竟是要传递什么信息呢？'
-				},
-				{
-					year: '不详',
-					title: '万霞山',
-					desc: '为万霞山宗门弟子。某次外出历练，伤亡惨重，宗门几近覆灭。幸存弟子无力维系，遂解散宗门，各奔他方谋生。'
-				},
-				{
-					year: '不详',
-					title: '不死鸟',
-					desc: '游历中听说的传闻。在大陆最东方的鸟。太阳升起时从一直往天上飞。没有人见过这种鸟的尸体。因此叫做不死鸟。'
-				},
-			]
-		})
+		data() {
+			return {
+				pics: [
+					'/static/bookcover/雅安.png',
+				],
+				pdfs: [
+					'https://yan0721-1316556944.cos.ap-guangzhou.myqcloud.com/yaan.pdf',
+				]
+			};
+		},
+
+		methods: {
+			show(index) {
+				console.log('点击了');
+				uni.showToast({
+					title: '点击生效',
+					icon: 'none'
+				});
+				const pdfUrl = this.pdfs[index];
+				// ① 先下载到本地
+				uni.downloadFile({
+					url: pdfUrl,
+					success: (res) => {
+						if (res.statusCode === 200) {
+							// uni.showToast({
+							// 	title: '文件路径: ' + res.tempFilePath,
+							// 	icon: 'none',
+							// 	// duration: 5000 // 显示时间
+							// });
+							// ② 再打开本地临时文件
+							uni.openDocument({
+								filePath: res.tempFilePath, // ✅ 临时路径
+								fileType: 'pdf',
+								showMenu: true,
+								success: () => {
+									// uni.showToast({
+									// 	title: 'PDF 打开成功',
+									// 	icon: 'none'
+									// });
+								},
+								fail: (err) => {
+									uni.showToast({
+										title: 'PDF 打开失败: ' + err.errMsg,
+										icon: 'none'
+									});
+								},
+							});
+						} else {
+							uni.showToast({
+								title: '下载失败',
+								icon: 'none'
+							});
+						}
+					},
+					fail: () => uni.showToast({
+						title: '网络错误',
+						icon: 'none'
+					})
+				});
+			}
+		}
 	}
 </script>
-<style scoped>
-	page,
+<style>
 	.page {
 		height: 100%;
 	}
 
-	.bg {
+	.screen-img {
 		position: fixed;
 		left: 0;
 		top: 0;
@@ -82,67 +92,33 @@
 		pointer-events: none;
 	}
 
-	.box {
+	.wrap {
 		position: relative;
 		z-index: 2;
 		height: 100vh;
-		padding: 40rpx;
+		padding: 40rpx 60rpx;
 		box-sizing: border-box;
+		overflow-y: auto;
 	}
 
-	.timeline {
-		padding-left: 40rpx;
-		margin-top: 5vh;
-		position: relative;
-	}
-
-	.timeline::before {
-		/* 竖线 */
-		content: '';
-		position: absolute;
-		left: 20rpx;
-		top: 0;
-		bottom: 0;
-		width: 2rpx;
-		background: #084579;
-	}
-
-	.item {
+	.list {
 		display: flex;
-		margin-bottom: 50rpx;
+		flex-wrap: wrap;
+		gap: 20rpx;
+		/* 两张图之间间隙 */
+		padding: 0 10rpx;
+		/* 左右留边，避免贴屏 */
 	}
 
-	.dot {
-		/* 圆点 */
-		width: 16rpx;
-		height: 16rpx;
-		border-radius: 50%;
-		background: #084579;
-		margin-right: 30rpx;
-		margin-top: 8rpx;
-		flex-shrink: 0;
+	.cell {
+		width: calc((100% - 20rpx) / 2);
+		/* 50% 宽，去掉 1 个 gap */
 	}
 
-	.content {
-		flex: 1;
-	}
-
-	.year {
-		font-size: 26rpx;
-		color: #084579;
-		font-weight: 600;
-	}
-
-	.title {
-		font-size: 32rpx;
-		color: #222;
-		margin: 6rpx 0;
-		font-weight: 600 
-	}
-
-	.desc {
-		font-size: 28rpx;
-		color: #555;
-		line-height: 1.6;
+	.thumb {
+		width: 100%;
+		height: 380rpx;
+		/* 想多高自己调 */
+		border-radius: 12rpx;
 	}
 </style>

@@ -1,0 +1,1 @@
+<view class="page"><image class="screen-img" src="{{a}}"/><scroll-view class="wrap" scroll-y><view class="list"><view wx:for="{{b}}" wx:for-item="src" wx:key="b" class="cell" bindtap="{{src.c}}"><image class="thumb" src="{{src.a}}" mode="aspectFill"/></view></view></scroll-view></view>

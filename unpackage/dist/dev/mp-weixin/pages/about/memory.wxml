@@ -1,0 +1,1 @@
+<view class="page"><image class="screen-img" src="{{a}}"/><view class="white-box"><scroll-view class="box-scroll" scroll-y><view class="story-txt"><rich-text nodes="{{b}}"/></view></scroll-view></view><view class="chapter-bar"><button wx:for="{{c}}" wx:for-item="text" wx:key="b" class="{{['chapter-btn', text.c && 'active']}}" bindtap="{{text.d}}">{{text.a}}</button></view></view>

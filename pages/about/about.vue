@@ -1,25 +1,32 @@
 <template>
 	<view class="page">
-		<image class="screen-img" src="/static/bg01.png" />
-		<image class="aboutPersn" src="/static/aboutPersn.png" mode="aspectFill" @tap="go('/pages/about/personInfo')" />
-		<text class="aboutPersnTxt">个人信息</text>
+		<image class="screen-img" src="/static/background/bg01.png" />
+		<image class="aboutPersn" src="/static/about/person.png" mode="aspectFill"
+			@tap="go('/pages/about/personInfo')" />
+		<text class="aboutPersnTxt">身份信息</text>
 		<view class="aboutPersnLine" />
-		<image class="aboutWord" src="/static/aboutWord.png" mode="aspectFill" @tap="go('/pages/about/wordInfo')" />
-		<text class="aboutWordTxt">四方世界</text>
-		<view class="aboutWordLine" />
-		<image class="aboutWeapon" src="/static/aboutWeapon.png" mode="aspectFill" @tap="go('/pages/about/weaponInfo')" />
-		<text class="aboutWeaponTxt">武器装备</text>
-		<view class="aboutWeaponLine" />
+		<image class="memory" src="/static/about/memory.png" mode="aspectFill" @tap="go('/pages/about/memory')" />
+		<text class="memoryTxt">记忆碎片</text>
+		<view class="memoryLine" />
+		<image class="belongings" src="/static/about/belongings.png" mode="aspectFill"
+			@tap="go('/pages/about/belongings')" />
+		<text class="belongingsTxt">随身物品</text>
+		<view class="belongingsLine" />
+		<image class="photo" src="/static/about/photo.png" mode="aspectFill" @tap="go('/pages/about/photo')" />
+		<text class="photoTxt">个人形象</text>
+		<view class="photoLine" />
 	</view>
 </template>
 
 <script>
 	export default {
-	  methods: {
-	    go(url) {
-	      uni.navigateTo({ url });
-	    }
-	  }
+		methods: {
+			go(url) {
+				uni.navigateTo({
+					url
+				});
+			}
+		}
 	}
 </script>
 
@@ -47,22 +54,6 @@
 		left: 10vw;
 	}
 
-	.aboutWord {
-		position: absolute;
-		width: 300rpx;
-		height: 300rpx;
-		top: 35vh;
-		right: 10vw;
-	}
-
-	.aboutWeapon {
-		position: absolute;
-		width: 300rpx;
-		height: 400rpx;
-		top: 65vh;
-		left: 10vw;
-	}
-
 	.aboutPersnTxt {
 		position: absolute;
 		top: 17vh;
@@ -81,37 +72,78 @@
 		background: #9E9E9E;
 	}
 
-	.aboutWordTxt {
+	.memory {
 		position: absolute;
-		top: 44vh;
+		width: 300rpx;
+		height: 300rpx;
+		top: 30vh;
+		right: 10vw;
+	}
+
+	.memoryTxt {
+		position: absolute;
+		top: 38vh;
 		left: 10vw;
 		font-size: 39rpx;
 		color: #fff;
 		background-color: #333;
 	}
 
-	.aboutWordLine {
+	.memoryLine {
 		position: absolute;
-		top: 48vh;
+		top: 42vh;
 		left: 10vw;
 		width: 35vw;
 		height: 1rpx;
 		background: #9E9E9E;
 	}
 
-	.aboutWeaponTxt {
+	.belongings {
 		position: absolute;
-		top: 75vh;
+		width: 300rpx;
+		height: 400rpx;
+		top: 50vh;
+		left: 10vw;
+	}
+
+	.belongingsTxt {
+		position: absolute;
+		top: 61vh;
 		right: 10vw;
 		font-size: 39rpx;
 		color: #fff;
 		background-color: #333;
 	}
 
-	.aboutWeaponLine {
+	.belongingsLine {
 		position: absolute;
-		top: 79vh;
+		top: 65vh;
 		right: 10vw;
+		width: 35vw;
+		height: 1rpx;
+		background: #9E9E9E;
+	}
+	.photo {
+		position: absolute;
+		width: 300rpx;
+		height: 320rpx;
+		top: 74vh;
+		right: 10vw;
+	}
+	
+	.photoTxt {
+		position: absolute;
+		top: 82vh;
+		left: 10vw;
+		font-size: 39rpx;
+		color: #fff;
+		background-color: #333;
+	}
+	
+	.photoLine {
+		position: absolute;
+		top: 86vh;
+		left: 10vw;
 		width: 35vw;
 		height: 1rpx;
 		background: #9E9E9E;

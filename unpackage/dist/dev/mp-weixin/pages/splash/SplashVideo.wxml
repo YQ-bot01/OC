@@ -1,1 +1,0 @@
-<view><video id="v" src="{{a}}" autoplay muted show-center-play-btn="{{false}}" controls="{{false}}" objectFit="cover" bindended="{{b}}"/></view>

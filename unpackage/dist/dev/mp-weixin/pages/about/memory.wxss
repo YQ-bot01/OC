@@ -1,0 +1,82 @@
+
+.page {
+		height: 100vh;
+		position: relative;
+}
+.screen-img {
+		position: fixed;
+		left: 0;
+		top: 0;
+		width: 100vw;
+		height: 100vh;
+		opacity: 0.25;
+		z-index: 1;
+		pointer-events: none;
+}
+
+	/* 绿色外框：固定尺寸，flex 竖排 */
+.white-box {
+		position: absolute;
+		left: 5vw;
+		top: 5vh;
+		width: 90vw;
+		height: 82vh;
+		/* 你原来就想要这个高度 */
+		background: #fff;
+		border-radius: 16px;
+		box-shadow: 0 0 0 4px #e8f5e9, 0 0 0 8px #fff;
+		z-index: 2;
+		display: flex;
+		flex-direction: column;
+		padding: 30rpx;
+		box-sizing: border-box;
+}
+
+	/* 滚动区：只占框内剩余高度 */
+.box-scroll {
+		flex: 1;
+		overflow: hidden;
+}
+.story-txt {
+		font-size: 28rpx;
+		line-height: 1.8;
+		color: #555;
+		display: block;
+		/* 让 text 节点支持 text-indent */
+}
+.story-txt .para {
+		margin: 0;
+		text-indent: 2em;
+		/* 首行空两格 */
+}
+.chapter-bar {
+		position: absolute;
+		left: 10vw;
+		bottom: 3vh;
+		width: 80vw;
+		display: flex;
+		justify-content: space-between;
+		gap: 24rpx;
+		/* 关键 1：按钮之间间距 */
+}
+.chapter-btn {
+		flex: 1;
+		height: 64rpx;
+		/* 关键 2：按钮高度变小 */
+		padding: 0 12rpx;
+		/* 关键 3：左右留白少一点 */
+		font-size: 28rpx;
+		/* 文字大小保持原样 */
+		background: #fff;
+		color: #333;
+		border: 2rpx solid #333;
+		border-radius: 12rpx;
+		box-shadow: 0 4rpx 0 #e8f5e9;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+}
+.chapter-btn.active {
+		background: #388e3c;
+		color: #ffffff;
+}

@@ -1,14 +1,15 @@
 {
   "pages": [
-    "pages/splash/SplashVideo",
     "pages/index/index",
     "pages/about/about",
     "pages/about/personInfo",
-    "pages/about/wordInfo",
-    "pages/about/weaponInfo",
+    "pages/about/memory",
+    "pages/about/belongings",
+    "pages/about/photo",
     "pages/tracks/tracks",
-    "pages/album/album",
-    "pages/explore/explore"
+    "pages/study/study",
+    "pages/create/PoemDetail",
+    "pages/create/create"
   ],
   "window": {
     "navigationBarTextStyle": "black",

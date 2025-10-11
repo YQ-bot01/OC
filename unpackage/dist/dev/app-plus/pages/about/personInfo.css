@@ -41,13 +41,51 @@
 		color: #000;
 		line-height: 1.6;
 }
-.para[data-v-996abc24] {
-		display: block;
-		font-size: 0.9375rem;
-		color: #000;
+.timeline[data-v-996abc24] {
+		padding-left: 1.25rem;
+		margin-top: 5vh;
+		position: relative;
+}
+.timeline[data-v-996abc24]::before {
+		/* 竖线 */
+		content: '';
+		position: absolute;
+		left: 0;
+		top: 0;
+		bottom: 0;
+		width: 0.0625rem;
+		background: #084579;
+}
+.item[data-v-996abc24] {
+		display: flex;
+		margin-bottom: 1.5625rem;
+}
+.dot[data-v-996abc24] {
+		/* 圆点 */
+		width: 0.5rem;
+		height: 0.5rem;
+		border-radius: 50%;
+		background: #084579;
+		margin-right: 0.9375rem;
+		margin-top: 0.25rem;
+		flex-shrink: 0;
+}
+.content[data-v-996abc24] {
+		flex: 1;
+}
+.year[data-v-996abc24] {
+		font-size: 0.8125rem;
+		color: #084579;
+		font-weight: 600;
+}
+.title[data-v-996abc24] {
+		font-size: 1rem;
+		color: #222;
+		margin: 0.1875rem 0;
+		font-weight: 600
+}
+.desc[data-v-996abc24] {
+		font-size: 0.875rem;
+		color: #555;
 		line-height: 1.6;
-		margin-bottom: 0.5625rem;
-		/* 段间距 */
-		text-indent: 2em;
-		/* 每段前空两格 */
 }
